@@ -1,0 +1,19 @@
+# Системный мусор Mac/Windows
+.DS_Store
+Thumbs.db
+
+# Node.js (если используешь Gulp/Webpack)
+node_modules/
+dist/
+*.log
+
+# IDE (настройки редактора не нужны команде)
+.vscode/
+.idea/
+
+# SASS (если есть папка .sass-cache)
+.sass-cache/
+
+# Компилированные файлы (если ты хочешь хранить только исходники)
+# Но обычно .min.css и .js оставляют, если нет CI/CD
+# assets/css/*.css.map
